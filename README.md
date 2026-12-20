@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello world, I'm JLBell274 🌌
 
-<!--
-**JLBell274/JLBell274** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · Building with Python and TypeScript
 
-Here are some ideas to get you started:
+> Hi everyone, I'm a systems programmer. Native Portuguese, conversational Estonian. Mostly R. Never far from comics. 💡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `Scala` · `Julia` · `Swift & iOS` · `Haskell` · `Python & pandas`
+
+### What I'm up to
+
+- 📚 Learning C and Java
+- 🧪 Exploring self-hosting
+- 🔨 Building a small CLI tool
+
+### Curious about
+
+- debugging
+- testing
+
+_Thanks for stopping by!_
